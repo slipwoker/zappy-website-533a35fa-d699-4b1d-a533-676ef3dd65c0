@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ein-gedi-s-blessing-from-jerusalem-anointing-oils-533a35fa.zappy5.app/sitemap.xml
